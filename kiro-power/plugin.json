@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zuvosign",
+  "version": "1.0.0",
+  "description": "Send PDFs for e-signature, see who has signed, send reminders, get the signed PDF and check signed PDFs, with your own ZuvoSign account.",
+  "author": { "name": "ZuvoSign", "email": "hello@zuvosign.com", "url": "https://zuvosign.com" },
+  "keywords": ["zuvosign", "e-signature", "esignature", "electronic signature", "sign pdf", "send for signature", "signature request", "verify pdf", "signed pdf"],
+  "homepage": "https://zuvosign.com/developers",
+  "repository": "https://github.com/zuvosign/zuvosign-mcp",
+  "license": "MIT"
+}
