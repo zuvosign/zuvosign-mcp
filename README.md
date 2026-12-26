@@ -1,5 +1,9 @@
 # ZuvoSign MCP server
 
+[![Free unlimited eSign with ZuvoSign: signed PDF, audit trail and certificate](assets/free-unlimited-esign.png)](https://zuvosign.com)
+
+**Free unlimited eSign for solo businesses and freelancers** ([fair use applies](https://zuvosign.com/pricing)), right from your AI assistant.
+
 Send PDFs for e-signature from your AI assistant, see who has signed, send reminders, get the signed PDF and check
 the signatures in any PDF, with your own ZuvoSign account.
 
